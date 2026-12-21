@@ -1,0 +1,6 @@
+*.blend[0-9]*
+*.blend@
+*.tmp
+__pycache__/
+.DS_Store
+Thumbs.db
